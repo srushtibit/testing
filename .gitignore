@@ -1,0 +1,306 @@
+# 🎯 REINFORCE Emergent Language Project .gitignore
+
+# ===================================
+# Python
+# ===================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ===================================
+# Virtual Environments
+# ===================================
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+conda-meta/
+*.txt
+*.env.example
+# ===================================
+# Environment Variables & Secrets
+# ===================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.key
+*.pem
+secrets.json
+config.json
+credentials.json
+*.docx
+*.json
+*.csv
+*.bin
+
+
+# API Keys (specific patterns)
+*api_key*
+*API_KEY*
+*secret*
+*SECRET*
+*token*
+*TOKEN*
+
+# ===================================
+# REINFORCE Training Data & Models
+# ===================================
+# Trained models and weights
+knowledge_base/reinforce_vocabulary.json
+knowledge_base/rl_vocabulary.json
+knowledge_base/emergent_language.json
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.ckpt
+*.pth
+*.pt
+
+# Training logs and metrics
+training_logs/
+logs/
+*.log
+training_results/
+model_checkpoints/
+tensorboard_logs/
+
+# Generated plots and visualizations
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.svg
+reinforce_training_results.png
+rl_training_results.png
+learning_curves.png
+
+# ===================================
+# Knowledge Base & Data
+# ===================================
+# Processed documents (can be regenerated)
+knowledge_base/processed_documents.json
+knowledge_base/vector_index/
+knowledge_base/embeddings/
+knowledge_base/faiss_index/
+
+# Large datasets
+data/
+datasets/
+*.csv
+*.xlsx
+*.json.gz
+*.parquet
+
+# ===================================
+# Machine Learning & AI
+# ===================================
+# Model artifacts
+models/
+checkpoints/
+saved_models/
+*.model
+*.weights
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+*.ipynb
+
+# MLflow
+mlruns/
+mlflow.db
+
+# Weights & Biases
+wandb/
+
+# ===================================
+# Development Tools
+# ===================================
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ===================================
+# Testing & Coverage
+# ===================================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# ===================================
+# Documentation
+# ===================================
+# Sphinx documentation
+docs/_build/
+.readthedocs.yml
+
+# ===================================
+# Temporary Files
+# ===================================
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
+*.rej
+*~
+
+# ===================================
+# REINFORCE Specific
+# ===================================
+# Episode data and replay buffers
+episodes/
+replay_buffer/
+experience_replay/
+
+# Policy networks and Q-tables
+policy_networks/
+q_tables/
+value_functions/
+
+# Training statistics
+training_stats/
+performance_metrics/
+learning_analytics/
+
+# Communication logs
+communication_logs/
+agent_interactions/
+conversation_history/
+
+# ===================================
+# AgentOps & Monitoring (if used)
+# ===================================
+.agentops/
+agentops_logs/
+monitoring_data/
+
+# ===================================
+# Database Files
+# ===================================
+*.db
+*.sqlite
+*.sqlite3
+
+# ===================================
+# Cache Directories
+# ===================================
+.cache/
+cache/
+__pycache__/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ===================================
+# Package Managers
+# ===================================
+# pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Poetry
+poetry.lock
+
+# Pipenv
+Pipfile.lock
+
+# ===================================
+# Specific to this project
+# ===================================
+# Generated language files (can be recreated)
+src/language/generated/
+emergent_vocabularies/
+learned_policies/
+
+# Demo outputs
+demo_outputs/
+chat_sessions/
+interaction_logs/
+
+# Backup files
+*.backup
+backup_*/
+
+# ===================================
+# Keep these files (negative patterns)
+# ===================================
+# Keep example configurations
+!config.example.json
+!.env.example
+
+# Keep documentation
+!README.md
+!*.md
+!docs/
+
+# Keep source code structure
+!src/
+!tests/
+
+# Keep essential data files
+!knowledge_base/manuals/
+!knowledge_base/tickets/
+!knowledge_base/sample_data/
+
+# ===================================
+# Comments for team
+# ===================================
+# This .gitignore is designed for the REINFORCE emergent language project
+# 
+# Key exclusions:
+# - Trained models (can be large and regenerated)
+# - API keys and secrets (security)
+# - Generated visualizations (can be recreated)
+# - Training logs and temporary files
+# - OS and IDE specific files
+#
+# To add your trained model to git (if small):
+# git add -f knowledge_base/reinforce_vocabulary.json
+#
+# To track specific training results:
+# git add -f specific_training_result.png

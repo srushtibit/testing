@@ -1,0 +1,36 @@
+version: '3.8'
+
+services:
+  enterprise-support:
+    build: .
+    container_name: enterprise-support-system
+    environment:
+      - PYTHONPATH=/app
+      - LOG_LEVEL=INFO
+    volumes:
+      - ./dataset:/app/dataset:ro
+      - ./knowledge_base:/app/knowledge_base
+      - ./logs:/app/logs
+      - ./.env:/app/.env:ro
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import sys; sys.exit(0)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  # Optional: Add a monitoring service
+  # monitoring:
+  #   image: prom/prometheus:latest
+  #   container_name: enterprise-support-monitoring
+  #   ports:
+  #     - "9090:9090"
+  #   volumes:
+  #     - ./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+
+networks:
+  default:
+    name: enterprise-support-network
